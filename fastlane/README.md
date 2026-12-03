@@ -9,3 +9,5 @@ Notes:
 - The metadata files are safe to commit and review like source code.
 - The CI workflow in [android-ci.yml](/C:/Users/drhoo/OneDrive/Documents/GitHub/dev-toolkit/.github/workflows/android-ci.yml) verifies lint, debug assembly, and release bundle generation.
 - A GitHub Actions release bundle will be debug-signed unless you later wire in your own signing secrets and keystore setup.
+
+[Buy me a coffee](https://buymeacoffee.com/dhooksterm)

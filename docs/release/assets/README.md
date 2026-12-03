@@ -34,3 +34,5 @@ python .\scripts\generate_store_assets.py
 ```
 
 The script overwrites the generated PNG files in this folder.
+
+[Buy me a coffee](https://buymeacoffee.com/dhooksterm)
